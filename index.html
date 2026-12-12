@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Interface Archive</title>
+
+  <!-- Google Fonts from Style Guide -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Inter:wght@400;500;600&family=Space+Grotesk:ital,wght@0,700;1,700&display=swap"
+    rel="stylesheet"
+  />
+
+  <!-- Bootstrap CSS -->
+  <link rel="stylesheet" href="bootstrap/bootstrap.min.css" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- Top Navbar -->
+  <nav class="navbar archive-navbar py-3 px-4 px-lg-5">
+    <div class="container-fluid p-0 d-flex justify-content-between align-items-center">
+      <a class="navbar-brand brand-title m-0" href="index.html">Interface Archive</a>
+      <a class="nav-link about-link p-0" href="about.html">About</a>
+
+    </div>
+  </nav>
+
+  <!-- Main Hero Section -->
+  <main class="container-fluid px-4 px-lg-5 py-5 hero-wrap d-flex align-items-center">
+    <div class="row w-100 align-items-center gy-5">
+
+      <!-- Left Column -->
+      <div class="col-lg-6">
+        <h1 class="hero-heading mb-4">
+          <span class="d-block">EXPLORE.</span>
+          <span class="d-block">EXPERIMENT.</span>
+          <span class="d-block accent-word">DISCOVER.</span>
+        </h1>
+
+        <p class="hero-subtext mb-4">
+          Step into the Interface Archive<br />
+          An interface space where you can<br />
+          experiment and explore principles of<br />
+          design
+        </p>
+
+        <a href="experiments.html" class="btn btn-explore d-inline-flex align-items-center gap-2">
+          <span>Explore the Lab</span>
+          <span aria-hidden="true">&#8599;</span>
+        </a>
+      </div>
+
+      <!-- Right Column -->
+      <div class="col-lg-6">
+        <div class="visual-container position-relative mx-auto">
+          <!-- Floating wireframe card -->
+          <div class="floating-card">
+            <div class="floating-card-header d-flex align-items-center px-3 py-2">
+              <span class="dot"></span>
+              <span class="dot"></span>
+              <span class="dot"></span>
+            </div>
+            <div class="floating-card-body p-3">
+              <p class="mb-0">
+                Sample UI card for testing typography, spacing, and visual hierarchy.
+              </p>
+            </div>
+            
+            <!-- cursor pointer -->
+            <svg
+              class="cursor-icon"
+              width="24"
+              height="28"
+              viewBox="0 0 24 28"
+              fill="none"
+              xmlns="http://www.w3.org/2000/svg"
+              aria-hidden="true"
+            >
+              <path
+                d="M2 2L21 14.5L12.5 16.5L8.5 25L2 2Z"
+                fill="#FFFFFF"
+                stroke="#000000"
+                stroke-width="2"
+                stroke-linejoin="round"
+              />
+            </svg>
+          </div>
+
+          <!-- Side Image -->
+          <img
+            src="images/front-page-image.jpg"
+            alt="Interface icons illustration"
+            class="img-fluid w-100 hero-illustration"
+          />
+        </div>
+      </div>
+
+    </div>
+  </main>
+
+  <!-- Bootstrap JS -->
+  <script src="bootstrap/bootstrap.bundle.min.js"></script>
+</body>
+</html>

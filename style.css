@@ -1,0 +1,139 @@
+
+/* Styleguide */
+:root {
+  --black: #000000;
+  --charcoal: #181922;
+  --cream: #FAF4ED;
+  --indigo: #6362E6;
+  --lime: #D1F17F;
+  --coral: #E6876E;
+  --lavender: #C7BEF3;
+
+  --font-display: 'Space Grotesk', sans-serif;
+  --font-sans: 'Inter', sans-serif;
+  --font-mono: 'IBM Plex Mono', monospace;
+}
+
+body {
+  background-color: var(--cream);
+  color: var(--charcoal);
+  font-family: var(--font-sans);
+  height: 100vh;
+  overflow: hidden;
+}
+
+/* Navbar */
+.archive-navbar {
+  background: var(--lavender);
+}
+
+.brand-title {
+  font-family: var(--font-display);
+  font-weight: 700;
+  font-size: 1.25rem;
+  color: var(--black);
+  letter-spacing: -0.02em;
+}
+
+.about-link {
+  font-family: var(--font-display);
+  font-size: 1.1rem;
+  color: var(--black);
+}
+
+.about-link:hover {
+  color: var(--indigo);
+}
+
+/* Hero Section */
+.hero-wrap {
+  height: calc(100vh - 64px);
+}
+
+.hero-heading {
+  font-family: var(--font-display);
+  font-weight: 700;
+  font-size: clamp(3rem, 6.2vw, 5.5rem);
+  line-height: 1.04;
+  letter-spacing: -0.03em;
+  color: var(--black);
+}
+
+.accent-word {
+  font-style: italic;
+  color: var(--indigo);
+}
+
+.hero-subtext {
+  font-family: var(--font-mono);
+  font-size: 1rem;
+  line-height: 1.45;
+  color: var(--charcoal);
+}
+
+/* Explore Button */
+.btn-explore {
+  background-color: var(--indigo);
+  color: var(--cream);
+  font-family: var(--font-mono);
+  font-size: 1.05rem;
+  padding: 0.85rem 1.75rem;
+  border-radius: 999px;
+  border: none;
+  transition: transform 0.15s ease, background-color 0.15s ease;
+}
+
+.btn-explore:hover,
+.btn-explore:focus {
+  background-color: var(--charcoal);
+  color: var(--cream);
+  transform: translateY(-2px);
+}
+
+/* Right Side Visual */
+.visual-container {
+  max-width: 620px;
+  padding-top: 2rem;
+}
+
+.hero-illustration {
+  border-radius: 12px;
+  mix-blend-mode: multiply;
+}
+
+.floating-card {
+  position: relative;
+  z-index: 2;
+  width: min(330px, 78%);
+  background-color: var(--cream);
+  border: 1.5px solid var(--black);
+  border-radius: 18px;
+  margin-left: 4%;
+  margin-bottom: -3.5rem;
+}
+
+.floating-card-header {
+  border-bottom: 1.25px solid var(--black);
+}
+
+.dot {
+  width: 11px;
+  height: 11px;
+  border-radius: 50%;
+  background-color: var(--black);
+  display: inline-block;
+  margin-right: 6px;
+}
+
+.floating-card-body {
+  font-family: var(--font-mono);
+  font-size: 0.78rem;
+  line-height: 1.4;
+  color: var(--charcoal);
+}
+
+.cursor-icon {
+  position: absolute;
+  right: 14px;
+  bottom: -10px;
+}
