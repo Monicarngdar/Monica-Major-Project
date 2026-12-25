@@ -37,6 +37,33 @@ exploreBtn.addEventListener("click", function (event) {
   });
 });
  
+
+// ABOUT PAGE TRANSITION
+const aboutLink = document.querySelector(".about-link");
+
+if (aboutLink) {
+    aboutLink.addEventListener("click", function(event) {
+        event.preventDefault();
+
+        const destination = this.href;
+
+        const tl = gsap.timeline({
+            onComplete: () => {
+                window.location.href = destination;
+            }
+        });
+
+        tl.to("main", {
+            opacity: 0,
+            y: -20,
+            duration: 0.4,
+            ease: "power2.inOut"
+        });
+    });
+}
+
+
+
  
  
  // Make stickers draggable on index.html 

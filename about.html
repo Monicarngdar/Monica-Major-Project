@@ -1,40 +1,192 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Interface Archive</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About</title>
 
-  <!-- Google Fonts from Style Guide -->
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link
-    href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Inter:wght@400;500;600&family=Space+Grotesk:ital,wght@0,700;1,700&display=swap"
-    rel="stylesheet"
-  />
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=IBM+Plex+Mono:wght@400;500&family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
 
-  <!-- Bootstrap CSS -->
-  <link rel="stylesheet" href="bootstrap/bootstrap.min.css" />
-  <link rel="stylesheet" href="style.css" />
+    <link rel="stylesheet" href="bootstrap/bootstrap.min.css">
+    <link rel="stylesheet" href="style.css">
 </head>
-<body>
 
-  <!-- Top Navbar -->
-  <nav class="navbar archive-navbar py-3 px-4 px-lg-5">
+<body class="about-page">
+
+<!-- NAVIGATION -->
+<nav class="navbar archive-navbar py-3 px-4 px-lg-5">
     <div class="container-fluid p-0 d-flex justify-content-between align-items-center">
-      <a class="navbar-brand brand-title m-0" href="index.html">Interface Archive</a>
-      <a class="nav-link about-link p-0" href="about.html">About</a>
-
+        <a class="navbar-brand brand-title m-0" href="index.html">Interface Archive</a>
+        <a class="nav-link brand-title about-link p-0" href="about.html">About</a>
     </div>
-  </nav>
+</nav>
+<main>
 
-  <!-- Main Hero Section -->
-  <main class="container-fluid px-4 px-lg-5 py-5 hero-wrap d-flex align-items-center">
-    <div class="row w-100 align-items-center gy-5">
+<!-- WHAT IS INTERFACE ARCHIVE -->
+<section class="about-project" id="about-project">
+<div class="container-fluid px-4 px-lg-5 py-5">
+    <div class="row align-items-center gy-5">
+        <div class="col-lg-6">
+            <h2>WHAT IS <em>INTERFACE ARCHIVE?</em></h2>
+            <p>
+                Interface Archive is an educational website
+                that introduces users to the fundamentals of
+                UX/UI design. It explores how different design
+                decisions influence the way people see,
+                understand and interact with digital products.
+            </p>
+            <p>
+                Instead of relying only on traditional
+                explanations, the website combines visual
+                examples, interactive experiments and practical
+                activities to make design concepts easier
+                to understand.
+            </p>
+        </div>
+        <div class="col-lg-6">
+            <div class="about-image">
+                <img src="images/about-visual2.png" alt="Interface Archive visual">
+            </div>
+        </div>
     </div>
-  </main>
+</div>
+</section>
 
-  <!-- Bootstrap JS -->
-  <script src="bootstrap/bootstrap.bundle.min.js"></script>
+<!-- PURPOSE -->
+<section class="about-purpose">
+<div class="container-fluid px-4 px-lg-5 py-5">
+    <div class="purpose-content">
+        <h2>IT'S ABOUT <span>HOW IT</span> <em>FEELS.</em></h2>
+        <p class="purpose-description">
+            Digital interfaces are part of everyday life,
+            but the design decisions behind them often go
+            unnoticed. Interface Archive aims to help users
+            recognise how layout, typography, colour and
+            interaction shape the experiences they use every day.
+        </p>
+        <div class="purpose-decoration">✳</div>
+    </div>
+</div>
+</section>
+
+<!-- TOPICS -->
+<section class="about-topics">
+<div class="container-fluid px-4 px-lg-5 py-5">
+<div class="topics-heading">
+    <h2>SIX TOPICS. <em>ENDLESS DETAILS.</em></h2>
+    <p>
+        Explore different areas of UX/UI design and discover
+        how small design decisions can make a big difference.
+    </p>
+</div>
+
+<div class="row mt-4">
+
+<!-- VISUAL HIERARCHY -->
+<div class="col-md-6 col-lg-4">
+    <article class="about-topic-card topic-lavender">
+        <div class="topic-art hierarchy-art">
+            <div class="hierarchy-box big"></div>
+            <div class="hierarchy-box medium"></div>
+            <div class="hierarchy-box small"></div>
+            <div class="hierarchy-button"></div>
+        </div>
+        <h3>Visual Hierarchy</h3>
+        <p>Discover how size, spacing and contrast guide users' attention.</p>
+    </article>
+</div>
+
+<!-- TYPOGRAPHY -->
+<div class="col-md-6 col-lg-4">
+    <article class="about-topic-card topic-lime">
+        <div class="topic-art typography-art">
+            <span class="type-big">Aa</span>
+            <span class="type-small">ABC abc 123</span>
+            <span class="type-italic">The details matter.</span>
+        </div>
+        <h3>Typography</h3>
+        <p>Explore how font choices, size, weight and spacing affect readability.</p>
+    </article>
+</div>
+
+<!-- COLOUR AND CONTRAST -->
+<div class="col-md-6 col-lg-4">
+    <article class="about-topic-card topic-coral">
+        <div class="topic-art palette-art">
+            <div class="palette-row">
+                <i></i>
+                <i></i>
+                <i></i>
+            </div>
+            <div class="palette-text">Aa</div>
+            <div class="palette-contrast">COLOUR / CONTRAST</div>
+        </div>
+        <h3>Colour & Contrast</h3>
+        <p>Understand how colour combinations influence visibility and accessibility.</p>
+    </article>
+</div>
+
+<!-- INTERACTIONS -->
+<div class="col-md-6 col-lg-4">
+    <article class="about-topic-card topic-cream">
+        <div class="topic-art interaction-art">
+            <div class="demo-button">CLICK ME!</div>
+            <div class="demo-toggle">
+                <span></span>
+            </div>
+            <div class="demo-cursor">↖</div>
+        </div>
+        <h3>Interactions</h3>
+        <p>Explore how interface elements respond to user actions.</p>
+    </article>
+</div>
+
+<!-- NAVIGATION AND WAYFINDING -->
+<div class="col-md-6 col-lg-4">
+    <article class="about-topic-card topic-lavender">
+        <div class="topic-art navigation-art">
+            <div class="nav-demo">
+                <span>HOME</span>
+                <span>ABOUT</span>
+                <span>WORK</span>
+            </div>
+            <div class="nav-arrow">↗</div>
+            <div class="nav-path"></div>
+        </div>
+        <h3>Navigation & Wayfinding</h3>
+        <p>Discover how navigation structures help users find their way around a website.</p>
+    </article>
+</div>
+
+<!-- FEEDBACK AND MICROINTERACTIONS -->
+<div class="col-md-6 col-lg-4">
+    <article class="about-topic-card topic-lime">
+        <div class="topic-art feedback-art">
+            <div class="feedback-message">
+                <span>✓</span>
+                SUCCESS!
+            </div>
+            <div class="feedback-progress">
+                <i></i>
+            </div>
+            <div class="feedback-notification">+1</div>
+        </div>
+        <h3>Feedback & Microinteractions</h3>
+        <p>Learn how small visual responses communicate the result of a user's actions.</p>
+    </article>
+</div>
+</div>
+</div>
+</section>
+
+
+
+</main>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.14.2/gsap.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.14.2/ScrollTrigger.min.js"></script>
+<script src="script/script.js"></script>
+<script src="bootstrap/bootstrap.bundle.min.js"></script>
 </body>
 </html>
