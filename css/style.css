@@ -29,7 +29,6 @@ body {
 }
 
 /* Navbar */
-/* Navbar */
 .archive-navbar {
     background: var(--lavender);
 }
@@ -147,25 +146,25 @@ body {
 .sticker:nth-child(1) {
   top: 5%;
   left: 5%;
-  width: 230px;
+  width: 350px;
 }
 
 .sticker:nth-child(2) {
   top: 5%;
   right: 3%;
-  width: 200px;
+  width: 350px;
 }
 
 .sticker:nth-child(3) {
   bottom: 3%;
   left: 5%;
-  width: 215px;
+  width: 350px;
 }
 
 .sticker:nth-child(4) {
   bottom: 2%;
   right: 3%;
-  width: 230px;
+  width: 350px;
 }
 
 .hero-illustration {
@@ -215,7 +214,6 @@ body {
 
 
 /* About Page */
-
 .about-page {
     height: auto !important;
     min-height: 100vh;
@@ -481,13 +479,16 @@ body {
 /* Topics cards */
 
 .about-topic-card {
-    margin-bottom: 20px;
     position: relative;
     height: 100%;
     min-height: 390px;
     padding: 1.5rem;
     border: 1.5px solid var(--charcoal);
-    box-shadow: 5px 5px 0 var(--charcoal);
+    box-shadow: 1px 1px 0 var(--charcoal);
+}
+
+.about-topics .row.mt-4 {
+    row-gap: 32px;
 }
 
 .topic-lavender,
@@ -791,46 +792,38 @@ body {
 
 
 
-/*Experimentation Section Styles*/
-
-
-
-
 
 /* Responsive Homepage mobile phone */
 @media (max-width: 991.98px) {
     body:not(.about-page) {
         height: 100vh;
     }
+
+    .sticker-area {
+        display: none;
+    }
+
+    .hero-wrap {
+        height: auto;
+        min-height: calc(100vh - 64px);
+        padding-top: 2rem;
+        padding-bottom: 3rem;
+    }
+
+    .hero-subtext {
+        text-align: left;
+        font-size: 0.8rem;
+        line-height: 1.5;
+        max-width: 280px;
+    }
+
+    .btn-explore {
+        font-size: 0.85rem;
+        padding: 0.65rem 1.3rem;
+    }
+
+    .floating-card {
+        margin-left: auto;
+        margin-right: auto;
+    }
 }
-  .sticker-area {
-    display: none;
-  }
-
-  .hero-wrap {
-    height: auto;
-    min-height: calc(100vh - 64px);
-    padding-top: 2rem ;
-    padding-bottom: 3rem;
-  }
-
-  .hero-subtext {
-    text-align: left;
-    font-size: 0.8rem;
-    line-height: 1.5;
-    max-width: 280px;
-}
-
-  .btn-explore {
-    font-size: 0.85rem;
-    padding: 0.65rem 1.3rem;
-  }
-
-  .floating-card {
-    margin-left: auto;
-    margin-right: auto;
-}
-
-
-
-
