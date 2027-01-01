@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Typography Experiment</title>
+
+  <!-- Google Fonts from Style Guide -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
+
+  <!-- Bootstrap CSS -->
+  <link rel="stylesheet" href="bootstrap/bootstrap.min.css" />
+  <link rel="stylesheet" href="css/experiments.css" />
+</head>
+
+<body class="experiments-page">
+
+<!-- NAVIGATION -->
+<nav class="navbar archive-navbar py-3 px-4 px-lg-5">
+    <div class="container-fluid p-0 d-flex justify-content-between align-items-center">
+        <a class="navbar-brand brand-title m-0" href="index.html">Interface Archive</a>
+
+        <div class="d-flex align-items-center">
+            <a class="nav-link brand-title about-link p-0" href="experiments.html">Experiments</a>
+            <a class="nav-link brand-title about-link p-0" href="info.html">About</a>
+        </div>
+    </div>
+</nav>
+
+<!-- TYPOGRAPHY EXPERIMENT -->
+<main class="typography-container">
+
+    <section id="challengeScreen">
+
+        <div class="heading-area">
+            <h1 id="challengeTitle">Match the size.</h1>
+
+            <div class="heading-accuracy" id="headingAccuracy">
+                <span>Your accuracy</span>
+                <strong><span id="headingScore">0</span>%</strong>
+            </div>
+        </div>
+
+        <div class="comparison-area">
+
+            <div class="card design-panel">
+                <div class="card-header">
+                    <span>Reference</span>
+                </div>
+                <div class="card-body" id="referenceCanvas"></div>
+            </div>
+
+            <div class="card design-panel">
+                <div class="card-header">
+                    <span>Your version</span>
+                </div>
+                <div class="card-body" id="workCanvas"></div>
+            </div>
+
+        </div>
+
+        <div class="controls-area">
+            <div>
+                <div class="controls-heading">Make your adjustments</div>
+                <div id="controls"></div>
+            </div>
+
+            <div>
+                <div class="controls-heading">The task</div>
+                <p id="taskDescription" style="font-size:0.9rem; line-height:1.7; max-width:350px; font-weight:400;">
+                    Adjust the text size until your version matches the reference.
+                </p>
+            </div>
+        </div>
+
+        <div class="button-row" id="actionRow">
+            <button id="submitButton" onclick="submitChallenge()">Check accuracy</button>
+            <button class="next-button" id="nextButton" onclick="nextChallenge()">Next challenge</button>
+        </div>
+
+    </section>
+
+    <section class="final-screen" id="finalScreen">
+        <h2>How did you do?</h2>
+        <div class="result-label">Final accuracy</div>
+        <div class="final-score" id="finalScore">0%</div>
+        <button class="restart-button" onclick="restartTest()">Try again</button>
+    </section>
+
+</main>
+
+<!-- Bootstrap JS -->
+<script src="bootstrap/bootstrap.bundle.min.js"></script>
+<script src="script/typography.js" defer></script>
+
+</body>
+</html>
+```

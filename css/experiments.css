@@ -1,0 +1,372 @@
+:root {
+    --black: #000000;
+    --charcoal: #181922;
+    --cream: #FAF4ED;
+    --indigo: #6362E6;
+    --lime: #D1F17F;
+    --coral: #E6876E;
+    --lavender: #C7BEF3;
+
+    --font-display: 'Tahoma', sans-serif;
+    --font-sans: 'Inter', sans-serif;
+    --font-mono: 'IBM Plex Mono', monospace;
+}
+
+body {
+    background-color: var(--cream);
+    color: var(--charcoal);
+    font-family: var(--font-sans);
+    min-height: 100vh;
+    overflow-x: hidden;
+    overflow-y: auto;
+}
+
+.archive-navbar {
+    background: var(--lavender);
+}
+
+.archive-navbar .container-fluid {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.archive-navbar .brand-title {
+    font-family: var(--font-display);
+    font-weight: 700;
+    font-size: 1.25rem;
+    color: var(--black);
+    letter-spacing: -0.02em;
+    text-decoration: none;
+    line-height: normal;
+    margin: 0;
+}
+
+.archive-navbar .about-link {
+    padding: 0;
+}
+
+.archive-navbar .about-link:hover {
+    color: var(--indigo);
+}
+
+.archive-navbar .d-flex.align-items-center {
+    gap: 40px;
+}
+
+.experiment-page {
+    min-height: 100vh;
+    overflow-x: hidden;
+    overflow-y: auto;
+}
+
+.experiment-page h1,
+.experiment-page h2 {
+    font-family: var(--font-display);
+    color: var(--black);
+}
+
+.experiment-page p {
+    font-family: var(--font-sans);
+    color: var(--charcoal);
+    line-height: 1.6;
+}
+
+.archive-navbar .d-flex.align-items-center {
+    gap: 40px !important;
+}
+
+.experiment-page {
+    min-height: 100vh;
+    overflow-x: hidden;
+    overflow-y: auto;
+}
+
+.experiment-page h1,
+.experiment-page h2 {
+    font-family: var(--font-display);
+    color: var(--black);
+}
+
+.experiment-page p {
+    font-family: var(--font-sans);
+    color: var(--charcoal);
+    line-height: 1.6;
+}
+
+@media (max-width: 767.98px) {
+    .experiment-page {
+        padding-left: 1rem;
+        padding-right: 1rem;
+    }
+
+    .archive-navbar .d-flex.align-items-center {
+        gap: 20px !important;
+    }
+}
+
+
+
+
+/* TYPOGRAPHY STYLES */
+.typography-container {
+    max-width: 1250px;
+    margin: auto;
+    padding: 45px 5vw 75px;
+}
+
+.heading-area {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 25px;
+    margin-bottom: 35px;
+}
+
+.heading-area h1 {
+    font-family: var(--font-display);
+    font-size: clamp(2.5rem, 5vw, 4.5rem);
+    font-weight: 400;
+    letter-spacing: -0.06em;
+    line-height: 1;
+    margin: 10px 0 0;
+}
+
+.heading-accuracy {
+    display: none;
+    align-items: center;
+    gap: 12px;
+    white-space: nowrap;
+    font-size: 0.85rem;
+    font-weight: 400;
+}
+
+.heading-accuracy.show {
+    display: flex;
+}
+
+.heading-accuracy strong {
+    font-family: var(--font-display);
+    font-size: 1.5rem;
+    font-weight: 400;
+}
+
+.comparison-area {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 18px;
+}
+
+.design-panel {
+    min-height: 260px;
+    background: #fffdf9;
+    border: 1px solid var(--black);
+    border-radius: 0;
+}
+
+.design-panel .card-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 13px 17px;
+    background: transparent;
+    border-bottom: 1px solid var(--black);
+    font-family: var(--font-sans);
+    font-size: 0.8rem;
+    font-weight: 400;
+}
+
+.design-panel .card-body {
+    min-height: 215px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 25px;
+    overflow: hidden;
+}
+
+.demo-text {
+    font-family: var(--font-display);
+    font-size: 48px;
+    font-weight: 500;
+    letter-spacing: 0;
+    line-height: 1.1;
+    color: #000;
+    text-align: center;
+    transition: all 0.15s ease;
+}
+
+.demo-button {
+    background: #A9C9F5;
+    color: var(--black);
+    border: 2px solid var(--black);
+    font-family: var(--font-sans);
+    font-weight: 500;
+    font-size: 16px;
+    padding: 15px 25px;
+    min-width: 150px;
+    min-height: 55px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    white-space: nowrap;
+}
+
+.controls-area {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 45px;
+    margin-top: 35px;
+}
+
+.controls-heading {
+    font-family: var(--font-sans);
+    font-size: 0.9rem;
+    font-weight: 500;
+    margin-bottom: 20px;
+}
+
+.control-item {
+    margin-bottom: 22px;
+}
+
+.control-label {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 10px;
+    font-size: 0.85rem;
+    font-weight: 400;
+}
+
+.control-value {
+    font-family: var(--font-sans);
+    font-size: 0.8rem;
+    font-weight: 400;
+}
+
+.typography-container input[type="range"] {
+    width: 100%;
+    accent-color: var(--black);
+    cursor: pointer;
+}
+
+.alignment-options {
+    display: flex;
+    gap: 8px;
+}
+
+.alignment-options button {
+    border: 1px solid var(--black);
+    background: transparent;
+    padding: 9px 16px;
+    font-family: var(--font-sans);
+    font-size: 0.8rem;
+    font-weight: 400;
+    cursor: pointer;
+}
+
+.alignment-options button.active {
+    background: var(--black);
+    color: white;
+}
+
+.button-row {
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    gap: 10px;
+    border-top: 1px solid var(--black);
+    padding-top: 22px;
+    margin-top: 12px;
+}
+
+.button-row button,
+.next-button,
+.restart-button {
+    border: 1px solid var(--black);
+    background: var(--black);
+    color: white;
+    padding: 12px 23px;
+    font-family: var(--font-display);
+    font-weight: 400;
+    cursor: pointer;
+    transition: background 0.2s ease, color 0.2s ease;
+}
+
+.button-row button:hover,
+.next-button:hover,
+.restart-button:hover {
+    background: white;
+    color: var(--black);
+}
+
+.next-button {
+    display: none;
+}
+
+.final-screen {
+    display: none;
+    padding: 65px 0;
+    border-top: 1px solid var(--black);
+}
+
+.final-screen.show {
+    display: block;
+}
+
+.final-screen h2 {
+    font-family: var(--font-display);
+    font-size: clamp(3rem, 7vw, 6rem);
+    font-weight: 400;
+    letter-spacing: -0.06em;
+    margin: 15px 0 30px;
+}
+
+.result-label {
+    font-family: var(--font-sans);
+    font-size: 0.85rem;
+    font-weight: 400;
+    margin-bottom: 5px;
+}
+
+.final-score {
+    font-family: var(--font-display);
+    font-size: clamp(4rem, 12vw, 9rem);
+    font-weight: 400;
+    letter-spacing: -0.08em;
+    line-height: 1;
+    margin-bottom: 30px;
+}
+
+@media (max-width: 768px) {
+    .typography-container {
+        padding: 30px 20px 55px;
+    }
+
+    .heading-area {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+    .comparison-area {
+        grid-template-columns: 1fr;
+    }
+
+    .design-panel {
+        min-height: 220px;
+    }
+
+    .design-panel .card-body {
+        min-height: 180px;
+    }
+
+    .controls-area {
+        grid-template-columns: 1fr;
+        gap: 15px;
+    }
+
+    .button-row {
+        align-items: flex-start;
+    }
+}
